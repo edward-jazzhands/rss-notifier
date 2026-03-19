@@ -1,0 +1,29 @@
+[project]
+name = "rss-notifier"
+version = "0.1.0"
+description = "Python script for checking subreddits for new posts using RSS"
+readme = "README.md"
+requires-python = ">=3.14"
+authors = [
+    { name = "Edward Jazzhands", email = "ed.jazzhands@gmail.com" }
+]
+license = { text = "MIT" }
+
+dependencies = [
+    "feedparser>=6.0.12",
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.urls]
+Repository = "https://github.com/edward-jazzhands/rss-notifier"
